@@ -16,12 +16,12 @@
         '<div class="flag">' + (FLAGS[s.id] || '') + (s.status === 'soon' ? '<span class="badge">New</span>' : '') + '</div>' +
         '<div class="body"><div class="stat">' + s.stat + '</div><h3>OneClick ' + s.name + '</h3><p>' + s.tagline + '</p><span class="go">Visit OneClick ' + s.name + ' →</span></div></a>';
     }).join('') +
-      '<a class="tile next" href="mailto:info@one-click-world.com?subject=Suggest%20a%20country"><div><div class="stat">Next</div><h3>Your country here</h3><p>Which homeland should we build next? Tell us.</p><span class="go">Suggest a country →</span></div></a>';
+      '<a class="tile next" href="mailto:info@oneclickireland.com?subject=Suggest%20a%20country"><div><div class="stat">Next</div><h3>Your country here</h3><p>Which homeland should we build next? Tell us.</p><span class="go">Suggest a country →</span></div></a>';
   }).catch(function () { grid.innerHTML = '<p>Sites are loading…</p>'; });
   var f = document.getElementById('signup');
   if (f) f.addEventListener('submit', function (e) {
     e.preventDefault();
     var m = f.querySelector('input').value.trim(); if (!m) return;
-    location.href = 'mailto:info@one-click-world.com?subject=Keep%20me%20posted&body=' + encodeURIComponent('Please add me to the OneClick World mailing list: ' + m);
+    location.href = 'mailto:info@oneclickireland.com?subject=Keep%20me%20posted&body=' + encodeURIComponent('Please add me to the OneClick World mailing list: ' + m);
   });
 })();
