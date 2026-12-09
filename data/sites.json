@@ -63,6 +63,14 @@
       "status": "soon",
       "tagline": "All 11 provinces, with food and drink, Belgians Abroad and three languages.",
       "stat": "11 provinces"
+    },
+    {
+      "id": "montenegro",
+      "name": "Montenegro",
+      "url": "https://oneclickmontenegro.com",
+      "status": "soon",
+      "tagline": "From the Bay of Kotor to Durmitor: all 24 municipalities and Montenegrins around the world.",
+      "stat": "24 municipalities"
     }
   ]
 }
